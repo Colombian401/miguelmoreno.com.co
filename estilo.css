@@ -1,0 +1,90 @@
+:root {
+  --papel: #f6f3ec;
+  --tinta: #1b1a17;
+  --gris: #6a655b;
+  --linea: #d9d3c5;
+  --acento: #7a3b1d;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papel: #16150f;
+    --tinta: #efeadd;
+    --gris: #a39c8c;
+    --linea: #35322a;
+    --acento: #e0a070;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main, header.sitio, footer.sitio {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+header.sitio {
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+header.sitio a { color: var(--gris); text-decoration: none; }
+header.sitio a:hover { color: var(--tinta); }
+h1, h2 {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-weight: 600;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); margin: 2rem 0 1rem; letter-spacing: -0.01em; }
+h2 { font-size: 1.3rem; margin: 2.5rem 0 0.5rem; }
+p, li { max-width: 38rem; }
+a { color: var(--acento); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
+.fecha { color: var(--gris); font-size: 0.95rem; }
+
+/* Portada */
+.portada { padding-top: 12vh; padding-bottom: 4rem; }
+.portada .oficio {
+  color: var(--gris);
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.portada h1 { margin-top: 0.75rem; }
+.portada .entrada { font-size: 1.25rem; line-height: 1.5; }
+.redes {
+  list-style: none;
+  padding: 0;
+  margin: 3rem 0 0;
+  border-top: 1px solid var(--linea);
+}
+.redes li { border-bottom: 1px solid var(--linea); max-width: none; }
+.redes a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  color: var(--tinta);
+  text-decoration: none;
+}
+.redes a span { color: var(--gris); font-size: 0.95rem; }
+.redes a:hover, .redes a:hover span { color: var(--acento); }
+
+footer.sitio {
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+  border-top: 1px solid var(--linea);
+  color: var(--gris);
+  font-size: 0.9rem;
+}
+footer.sitio a { color: var(--gris); margin-right: 1.25rem; }
